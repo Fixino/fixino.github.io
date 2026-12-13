@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fixino | Jasa Rakit Alat IoT, Arduino &amp; ESP32 di Depok</title>
+<meta name="description" content="Fixino adalah jasa rakit alat IoT dan AI di Depok: alat tugas akhir, monitoring IoT untuk UMKM dan peternakan, TinyML, desain &amp; print 3D, desain PCB, serta web dan aplikasi IoT. Konsultasi gratis.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0f6fd6">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="Fixino">
+<meta property="og:title" content="Fixino | Jasa Rakit Alat IoT, Arduino &amp; ESP32 di Depok">
+<meta property="og:description" content="Dari rangkaian, casing 3D, hingga aplikasinya. Alat TA, monitoring IoT untuk usaha, TinyML, 3D print, PCB, dan web/app IoT. Konsultasi gratis.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Fixino",
+  "description": "Jasa rakit alat IoT dan AI: alat tugas akhir, monitoring IoT untuk usaha, TinyML, desain dan print 3D, desain PCB, serta web dan aplikasi IoT.",
+  "telephone": "+6285975235207",
+  "address": {"@type": "PostalAddress", "addressLocality": "Depok", "addressRegion": "Jawa Barat", "addressCountry": "ID"},
+  "areaServed": "Depok dan sekitarnya",
+  "sameAs": ["https://www.instagram.com/fixino.id/", "https://www.tiktok.com/@fixino.id"],
+  "knowsAbout": ["IoT", "Arduino", "ESP32", "TinyML", "Machine Learning", "3D Printing", "Desain PCB"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "Berapa lama waktu pengerjaannya?", "acceptedAnswer": {"@type": "Answer", "text": "Tergantung kompleksitas alat. Perkiraan jadwal yang realistis selalu kami tuliskan di penawaran sebelum pengerjaan dimulai."}},
+    {"@type": "Question", "name": "Apakah ada garansi?", "acceptedAnswer": {"@type": "Answer", "text": "Ya. Setiap proyek mendapat garansi 14 hari setelah serah terima dan revisi maksimal 2 kali."}},
+    {"@type": "Question", "name": "Siapa yang membeli komponennya?", "acceptedAnswer": {"@type": "Answer", "text": "Komponen kami belikan agar kualitasnya terjamin, dan dicantumkan terpisah di penawaran. DP 50% digunakan untuk pembelian komponen."}},
+    {"@type": "Question", "name": "Wilayah mana saja yang dilayani?", "acceptedAnswer": {"@type": "Answer", "text": "Instalasi di lokasi melayani Depok dan sekitarnya. Desain 3D, PCB, model AI, dan web/app dapat dikerjakan jarak jauh."}}
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#17c79b; --blue:#0f6fd6; --navy:#0b2545; --ink:#14213d;
+  --muted:#5b6b82; --paper:#f4f7fb; --line:#dfe6ef; --white:#fff;
+  --blue2:#0a4cbf;
+  --grad:linear-gradient(135deg,#17c79b 0%,#0f6fd6 55%,#0a4cbf 100%);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--white);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.display{font-family:Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.5px;line-height:1.02}
+.kicker{font-size:13px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;color:var(--blue)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:999px;font-weight:700;font-size:15px;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--white);color:var(--navy);box-shadow:0 10px 30px rgba(11,37,69,.25)}
+.btn-ghost{border:2px solid rgba(255,255,255,.7);color:#fff}
+.btn-grad{background:var(--grad);color:#fff;box-shadow:0 10px 30px rgba(15,111,214,.3)}
+.btn svg{width:18px;height:18px}
+
+/* NAV */
+nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:21px;color:var(--navy)}
+.logo-mark{width:36px;height:36px;display:block}
+.nav-links{display:flex;gap:28px;font-size:15px;font-weight:600;color:var(--muted)}
+.nav-links a:hover{color:var(--blue)}
+.nav-cta{padding:10px 18px;font-size:14px}
+
+/* HERO */
+.hero{background:var(--grad);color:#fff;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);background-size:40px 40px;pointer-events:none}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center;padding-top:84px;padding-bottom:96px;position:relative;z-index:1}
+.hero .kicker{color:#e6fff7}
+.hero h1{font-size:clamp(52px,7vw,92px);margin:14px 0 22px}
+.hero h1 .box{display:inline-block;background:#fff;color:var(--navy);padding:0 14px;transform:rotate(-1.5deg)}
+.hero p.lead{font-size:18px;max-width:520px;opacity:.95}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 32px}
+.chip{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);padding:6px 14px;border-radius:999px;font-size:13px;font-weight:600}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+
+/* SHOWCASE SLIDER */
+.showcase{position:relative;width:100%;max-width:440px;justify-self:end}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;border-radius:26px;box-shadow:0 30px 60px rgba(11,37,69,.35);background:#fff;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;min-width:0;scroll-snap-align:start;position:relative;display:flex;flex-direction:column;background:#fff}
+.slide img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;display:block}
+.slide-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px;color:var(--navy)}
+.slide-bar small{display:block;font-size:11px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:var(--blue)}
+.slide-bar b{font-size:17px;font-weight:800}
+.slide-btn{flex-shrink:0;background:var(--grad);color:#fff;font-weight:700;font-size:14px;padding:10px 16px;border-radius:999px}
+.slide.promo{background:var(--navy);color:#fff}
+.promo-in{aspect-ratio:4/5;padding:34px 30px;display:flex;flex-direction:column;position:relative;overflow:hidden;flex:1 0 auto}
+.promo-in::before{content:"";position:absolute;right:-90px;top:-90px;width:280px;height:280px;border-radius:50%;background:var(--grad);opacity:.55}
+.promo-in>*{position:relative}
+.promo-tag{align-self:flex-start;background:var(--green);color:var(--navy);font-weight:800;font-size:12px;letter-spacing:1px;text-transform:uppercase;padding:6px 12px;border-radius:999px}
+.promo-title{font-size:56px;margin:18px 0 14px}
+.promo-in p{opacity:.88;font-size:15px}
+.promo-in ul{list-style:none;margin:16px 0 0;font-size:15px;font-weight:600}
+.promo-in li{padding:6px 0 6px 26px;position:relative}
+.promo-in li::before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:800}
+.promo-act{margin-top:auto;display:flex;gap:10px;flex-wrap:wrap}
+.promo-act .btn{padding:12px 18px;font-size:14px;cursor:pointer;font-family:inherit;background:none}
+.promo-act .btn-primary{background:#fff}
+.nav-arrow{position:absolute;top:42%;width:44px;height:44px;border-radius:50%;border:none;background:#fff;box-shadow:0 8px 20px rgba(11,37,69,.25);display:grid;place-items:center;cursor:pointer;z-index:2}
+.nav-arrow svg{width:22px;height:22px;stroke:var(--navy);fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.nav-arrow.prev{left:-22px}.nav-arrow.next{right:-22px}
+.dots{display:flex;justify-content:center;gap:7px;margin-top:16px}
+.dots button{width:8px;height:8px;border-radius:999px;border:none;background:rgba(255,255,255,.45);cursor:pointer;padding:0;transition:width .25s,background .25s}
+.dots button.on{width:24px;background:#fff}
+
+/* SECTIONS */
+section{padding:96px 0}
+.sec-head{max-width:640px;margin-bottom:48px}
+.sec-head h2{font-size:clamp(38px,5vw,56px);color:var(--navy);margin:10px 0 14px}
+.sec-head p{color:var(--muted);font-size:17px}
+.bg-paper{background:var(--paper)}
+
+/* LAYANAN */
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.svc{background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.svc:hover{transform:translateY(-4px);box-shadow:0 20px 40px rgba(11,37,69,.08)}
+.svc-icon{width:52px;height:52px;border-radius:14px;background:var(--grad);display:grid;place-items:center;margin-bottom:18px}
+.svc-icon svg{width:26px;height:26px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.svc h3{font-size:20px;font-weight:800;color:var(--navy);margin-bottom:4px}
+.svc .for{font-size:13px;font-weight:700;color:var(--blue);margin-bottom:12px}
+.svc p{color:var(--muted);font-size:15px;margin-bottom:16px}
+.svc ul{list-style:none;font-size:14px;margin-bottom:22px}
+.svc li{padding:5px 0 5px 24px;position:relative}
+.svc li::before{content:"";position:absolute;left:0;top:10px;width:14px;height:14px;border-radius:50%;background:var(--grad)}
+.svc li::after{content:"";position:absolute;left:4px;top:14px;width:5px;height:3px;border-left:2px solid #fff;border-bottom:2px solid #fff;transform:rotate(-45deg)}
+.price{margin-top:auto;padding-top:16px;border-top:1px dashed var(--line);display:flex;align-items:baseline;justify-content:space-between}
+.price small{font-size:13px;color:var(--muted);font-weight:600}
+.price b{font-size:20px;font-weight:800;color:var(--navy)}
+.price b.ask{font-size:16px;color:var(--blue)}
+.svc-link{display:inline-flex;align-items:center;gap:6px;margin-top:14px;font-size:14px;font-weight:700;color:var(--blue)}
+.svc-link:hover{text-decoration:underline}
+.price-note{margin-top:22px;font-size:14px;color:var(--muted);text-align:center}
+
+/* PORTOFOLIO */
+.pf-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+
+.pf{border-radius:20px;overflow:hidden;background:#fff;border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.pf:hover{transform:translateY(-4px);box-shadow:0 20px 40px rgba(11,37,69,.1)}
+.pf-img{aspect-ratio:4/5;overflow:hidden;background:var(--paper)}
+.pf-img>img{width:100%;height:100%;object-fit:cover;display:block}
+.pf-body{padding:18px 20px 20px}
+.work{list-style:none;margin:0 0 14px;font-size:13px;color:var(--ink)}
+.work li{padding:3px 0 3px 16px;position:relative}
+.work li::before{content:"";position:absolute;left:0;top:11px;width:7px;height:7px;border-radius:2px;background:var(--grad)}
+.pf-cta{display:inline-block;margin-top:14px;font-size:14px;font-weight:700;color:var(--blue)}
+.pf-cta:hover{text-decoration:underline}
+.pf:target{outline:3px solid var(--green);outline-offset:4px;animation:pulse 1.6s ease 2}
+@keyframes pulse{50%{outline-color:transparent}}
+.pf{scroll-margin-top:90px}
+.pf-label{font-size:11px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:var(--blue)}
+.pf-body h3{font-size:18px;font-weight:800;color:var(--navy);margin:2px 0 6px}
+.pf-body p{color:var(--muted);font-size:14px;margin-bottom:14px}
+.stack{display:flex;flex-wrap:wrap;gap:6px}
+.stack span{font-size:12px;font-weight:700;color:var(--blue);background:#eaf2fd;padding:4px 10px;border-radius:999px}
+
+/* CARA ORDER */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.step{background:#fff;border:2px solid var(--navy);border-radius:20px;padding:26px}
+.step .num{font-family:Anton,sans-serif;font-size:48px;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1}
+.step h3{font-size:18px;font-weight:800;color:var(--navy);margin:10px 0 6px}
+.step p{font-size:14px;color:var(--muted)}
+
+/* FAQ */
+.faq{max-width:820px}
+details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 24px;margin-bottom:12px}
+summary{font-weight:700;font-size:17px;color:var(--navy);cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:24px;color:var(--blue);font-weight:600}
+details[open] summary::after{content:"–"}
+details p{margin-top:10px;color:var(--muted);font-size:15px}
+
+/* CTA */
+.cta{background:var(--navy);color:#fff;border-radius:28px;padding:64px;display:flex;justify-content:space-between;align-items:center;gap:32px;position:relative;overflow:hidden}
+.cta::before{content:"";position:absolute;right:-120px;top:-120px;width:360px;height:360px;border-radius:50%;background:var(--grad);opacity:.35}
+.cta h2{font-size:clamp(36px,4.5vw,54px);position:relative}
+.cta h2 span{color:var(--green)}
+.cta p{opacity:.85;margin-top:10px;position:relative}
+.cta .btn{position:relative;flex-shrink:0}
+
+/* FOOTER */
+footer{padding:40px 0 48px;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.socials{display:flex;gap:10px}
+.socials a{width:40px;height:40px;border-radius:12px;border:1px solid var(--line);display:grid;place-items:center}
+.socials a:hover{border-color:var(--blue)}
+.socials svg{width:18px;height:18px;stroke:var(--navy);fill:none;stroke-width:2}
+
+
+/* CHATBOT */
+.chat-launch{position:fixed;right:22px;bottom:22px;z-index:80;display:flex;align-items:center;gap:10px;background:var(--grad);color:#fff;border:none;border-radius:999px;padding:12px 20px 12px 14px;font:700 15px Inter,sans-serif;box-shadow:0 12px 30px rgba(15,111,214,.4);cursor:pointer}
+.chat-launch .av{width:34px;height:34px;border-radius:50%;background:#fff;display:grid;place-items:center}
+.chat-launch .av img{width:24px;height:24px;border-radius:6px}
+.chat-launch .ping{position:absolute;top:6px;left:40px;width:10px;height:10px;border-radius:50%;background:#ff5a5f;border:2px solid #fff}
+.chat{position:fixed;right:22px;bottom:90px;z-index:81;width:370px;max-width:calc(100vw - 24px);height:560px;max-height:calc(100vh - 120px);background:#fff;border-radius:22px;box-shadow:0 30px 70px rgba(11,37,69,.3);display:flex;flex-direction:column;overflow:hidden;transform:translateY(16px) scale(.98);opacity:0;pointer-events:none;transition:.22s ease}
+.chat.open{transform:none;opacity:1;pointer-events:auto}
+.chat-head{background:var(--grad);color:#fff;padding:16px 18px;display:flex;align-items:center;gap:12px}
+.chat-head .av{width:40px;height:40px;border-radius:12px;background:#fff;display:grid;place-items:center}
+.chat-head .av img{width:28px;height:28px;border-radius:7px}
+.chat-head b{display:block;font-size:16px}
+.chat-head small{font-size:12px;opacity:.9;display:flex;align-items:center;gap:6px}
+.chat-head small::before{content:"";width:7px;height:7px;border-radius:50%;background:#7dffcf}
+.chat-close{margin-left:auto;background:rgba(255,255,255,.18);border:none;color:#fff;width:32px;height:32px;border-radius:10px;font-size:20px;cursor:pointer;line-height:1}
+.chat-body{flex:1;overflow-y:auto;padding:16px;background:var(--paper);display:flex;flex-direction:column;gap:10px}
+.msg{max-width:85%;padding:10px 14px;border-radius:16px;font-size:14px;line-height:1.5;white-space:pre-line}
+.msg.bot{background:#fff;color:var(--ink);border:1px solid var(--line);border-bottom-left-radius:6px;align-self:flex-start}
+.msg.user{background:var(--blue);color:#fff;border-bottom-right-radius:6px;align-self:flex-end}
+.msg a{color:var(--blue);font-weight:700}
+.msg .wa{display:inline-block;margin-top:8px;background:#25d366;color:#fff;padding:8px 14px;border-radius:999px;text-decoration:none}
+.typing{display:flex;gap:4px;padding:14px}
+.typing i{width:7px;height:7px;border-radius:50%;background:#9fb0c6;animation:bl 1s infinite}
+.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes bl{50%{opacity:.3;transform:translateY(-3px)}}
+.quick{display:flex;flex-wrap:wrap;gap:6px;align-self:flex-start}
+.quick button{background:#fff;border:1.5px solid var(--blue);color:var(--blue);font:600 13px Inter,sans-serif;padding:7px 12px;border-radius:999px;cursor:pointer}
+.quick button:hover{background:var(--blue);color:#fff}
+.chat-input{display:flex;gap:8px;padding:12px;border-top:1px solid var(--line);background:#fff}
+.chat-input input{flex:1;border:1.5px solid var(--line);border-radius:999px;padding:10px 16px;font:14px Inter,sans-serif;outline:none}
+.chat-input input:focus{border-color:var(--blue)}
+.chat-input button{width:42px;height:42px;border-radius:50%;border:none;background:var(--grad);display:grid;place-items:center;cursor:pointer}
+.chat-input svg{width:18px;height:18px;stroke:#fff;fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.chat-note{font-size:11px;color:var(--muted);text-align:center;padding:0 12px 10px;background:#fff}
+@media (max-width:520px){.chat-launch span.t{display:none}.chat-launch{padding:12px}.chat{right:12px;bottom:84px}}
+
+@media (max-width:1100px){.pf-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:900px){
+  .nav-arrow.prev{left:8px}.nav-arrow.next{right:8px}
+  .nav-links{display:none}
+  .hero .wrap{grid-template-columns:minmax(0,1fr);padding-top:56px;padding-bottom:64px}
+  .showcase{max-width:420px;margin:0 auto;width:100%;justify-self:center}
+  .svc-grid,.pf-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  section{padding:64px 0}
+  .cta{flex-direction:column;align-items:flex-start;padding:40px 28px}
+}
+@media (max-width:520px){
+  .steps{grid-template-columns:1fr}
+  .nav-cta{display:none}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="#" class="logo"><img class="logo-mark" src="data:image/png;base64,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" alt="Logo Fixino">Fixino</a>
+    <div class="nav-links">
+      <a href="#layanan">Layanan</a>
+      <a href="#portofolio">Portofolio</a>
+      <a href="#cara-order">Cara Order</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <a class="btn btn-grad nav-cta" href="https://wa.me/6285975235207?text=Halo%20Fixino%2C%20saya%20ingin%20konsultasi%20tentang%20pembuatan%20alat." target="_blank" rel="noopener">Konsultasi Gratis</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <div class="kicker">Jasa Rakit Alat IoT &amp; AI · Depok</div>
+      <h1 class="display">Ide Kamu<br><span class="box">Jadi Alat</span></h1>
+      <p class="lead">Alat IoT dan AI berbasis Arduino dan ESP32 untuk tugas akhir, usaha, dan sekolah di Depok. Kamu cukup bawa idenya, kami rakit sampai alatnya jalan.</p>
+      <div class="chips">
+        <span class="chip">Arduino</span><span class="chip">ESP32</span><span class="chip">IoT</span><span class="chip">TinyML</span><span class="chip">3D Print</span><span class="chip">PCB</span>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://wa.me/6285975235207?text=Halo%20Fixino%2C%20saya%20ingin%20konsultasi%20tentang%20pembuatan%20alat." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="#25d366"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.5-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
+          Konsultasi Gratis via WhatsApp
+        </a>
+        <a class="btn btn-ghost" href="#portofolio">Lihat Portofolio</a>
+      </div>
+    </div>
+
+    <div class="showcase">
+      <div class="track" id="track">
+          <div class="slide" role="group" aria-label="Smart Home">
+            <img src="img/smart-home.jpg" alt="Smart Home" width="1080" height="1350">
+            <div class="slide-bar"><div><small>Proyek Klien</small><b>Smart Home</b></div><a class="slide-btn" href="#proyek-smart-home">Lihat detail →</a></div>
+          </div>
+          <div class="slide" role="group" aria-label="Monitoring PLTS">
+            <img src="img/plts.jpg" alt="Monitoring PLTS" width="1080" height="1350" loading="lazy">
+            <div class="slide-bar"><div><small>Founder Project</small><b>Monitoring PLTS</b></div><a class="slide-btn" href="#proyek-plts">Lihat detail →</a></div>
+          </div>
+          <div class="slide" role="group" aria-label="Smart Farming">
+            <img src="img/smart-farming.jpg" alt="Smart Farming" width="1080" height="1350" loading="lazy">
+            <div class="slide-bar"><div><small>Proyek Klien</small><b>Smart Farming</b></div><a class="slide-btn" href="#proyek-smart-farming">Lihat detail →</a></div>
+          </div>
+          <div class="slide promo" role="group" aria-label="Konsultasi gratis">
+            <div class="promo-in">
+              <span class="promo-tag">Konsultasi Gratis</span>
+              <div class="promo-title display">Punya Ide<br>Alat Sendiri?</div>
+              <p>Ceritakan masalah atau idemu. Kami bantu cek kebutuhan, komponen, dan estimasi biayanya, tanpa komitmen.</p>
+              <ul><li>Alat tugas akhir &amp; riset</li><li>Monitoring untuk usaha &amp; kandang</li><li>AI yang berjalan di dalam alat</li></ul>
+              <div class="promo-act"><a class="btn btn-primary" href="https://wa.me/6285975235207?text=Halo%20Fixino%2C%20saya%20punya%20ide%20alat%20dan%20ingin%20konsultasi%20gratis." target="_blank" rel="noopener">Chat WhatsApp</a><button class="btn btn-ghost" type="button" data-open-chat>Tanya Asisten</button></div>
+            </div>
+          </div>
+          <div class="slide" role="group" aria-label="Monitor Kolam">
+            <img src="img/monitor-kolam.jpg" alt="Monitor Kolam" width="1080" height="1350" loading="lazy">
+            <div class="slide-bar"><div><small>Proyek Klien</small><b>Monitor Kolam</b></div><a class="slide-btn" href="#proyek-monitor-kolam">Lihat detail →</a></div>
+          </div>
+          <div class="slide" role="group" aria-label="Sortir Otomatis">
+            <img src="img/sortir-otomatis.jpg" alt="Sortir Otomatis" width="1080" height="1350" loading="lazy">
+            <div class="slide-bar"><div><small>Proyek Klien</small><b>Sortir Otomatis</b></div><a class="slide-btn" href="#proyek-sortir-otomatis">Lihat detail →</a></div>
+          </div>
+          <div class="slide" role="group" aria-label="Smart Poultry">
+            <img src="img/smart-poultry.jpg" alt="Smart Poultry" width="1080" height="1350" loading="lazy">
+            <div class="slide-bar"><div><small>Founder Project</small><b>Smart Poultry</b></div><a class="slide-btn" href="#proyek-smart-poultry">Lihat detail →</a></div>
+          </div>
+          <div class="slide" role="group" aria-label="Kolam Koi Pintar">
+            <img src="img/kolam-koi.jpg" alt="Kolam Koi Pintar" width="1080" height="1350" loading="lazy">
+            <div class="slide-bar"><div><small>Founder Project</small><b>Kolam Koi Pintar</b></div><a class="slide-btn" href="#proyek-kolam-koi">Lihat detail →</a></div>
+          </div>
+          <div class="slide" role="group" aria-label="Palang Otomatis">
+            <img src="img/palang-otomatis.jpg" alt="Palang Otomatis" width="1080" height="1350" loading="lazy">
+            <div class="slide-bar"><div><small>Founder Project</small><b>Palang Otomatis</b></div><a class="slide-btn" href="#proyek-palang-otomatis">Lihat detail →</a></div>
+          </div>
+      </div>
+      <button class="nav-arrow prev" type="button" aria-label="Sebelumnya" data-dir="-1"><svg viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg></button>
+      <button class="nav-arrow next" type="button" aria-label="Berikutnya" data-dir="1"><svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></button>
+      <div class="dots" id="dots"></div>
+    </div>
+  </div>
+</header>
+
+<section id="layanan">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Layanan</div>
+      <h2 class="display">Dari Rangkaian<br>Sampai Aplikasi</h2>
+      <p>Rangkaian, casing, PCB, sampai aplikasinya dikerjakan di satu tempat. Kamu tidak perlu mencari orang berbeda untuk setiap bagian alat.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc">
+        <div class="svc-icon"><svg viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></div>
+        <h3>Fixino Campus</h3><div class="for">Mahasiswa &amp; riset</div>
+        <p>Kamu yang merancang, kami bantu rakit, program, dan uji alat tugas akhirmu.</p>
+        <ul><li>Rakit &amp; wiring alat</li><li>Firmware Arduino / ESP32</li><li>Dashboard &amp; IoT</li><li>Sesi penjelasan cara kerja alat</li></ul>
+        <div class="price"><small>Mulai dari</small><b>Rp 500 rb</b></div><a class="svc-link" href="https://wa.me/6285975235207?text=Halo%20Fixino%2C%20saya%20ingin%20bertanya%20tentang%20layanan%20Campus%20%28alat%20tugas%20akhir%29." target="_blank" rel="noopener">Tanya via WhatsApp →</a>
+      </div>
+      <div class="svc">
+        <div class="svc-icon"><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="m7 14 4-4 3 3 5-6"/></svg></div>
+        <h3>Fixino Solutions</h3><div class="for">UMKM, peternakan, kos &amp; toko</div>
+        <p>Pantau freezer, kandang, atau kolam dari HP, dan dapat notifikasi saat kondisinya bermasalah.</p>
+        <ul><li>Suhu kulkas, kandang, kolam</li><li>Notifikasi WhatsApp / Telegram</li><li>Instalasi di lokasi (Depok)</li><li>Trainer kit IoT untuk SMK</li></ul>
+        <div class="price"><small>Mulai dari</small><b>Rp 1,5 jt</b></div><a class="svc-link" href="https://wa.me/6285975235207?text=Halo%20Fixino%2C%20saya%20ingin%20tanya%20estimasi%20harga%20untuk%20layanan%20Solutions%20%28monitoring%20IoT%20untuk%20usaha%29." target="_blank" rel="noopener">Tanya via WhatsApp →</a>
+      </div>
+      <div class="svc">
+        <div class="svc-icon"><svg viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg></div>
+        <h3>Fixino AI</h3><div class="for">Startup, usaha &amp; riset</div>
+        <p>Model machine learning yang dilatih dari datamu dan bisa berjalan langsung di ESP32.</p>
+        <ul><li>Klasifikasi, prediksi, deteksi</li><li>Respons cepat, tetap jalan tanpa internet</li><li>Data tidak perlu dikirim ke mana-mana</li><li>Model custom + API bila dibutuhkan</li></ul>
+        <div class="price"><small>Mulai dari</small><b>Rp 1,75 jt</b></div><a class="svc-link" href="https://wa.me/6285975235207?text=Halo%20Fixino%2C%20saya%20ingin%20tanya%20estimasi%20harga%20untuk%20layanan%20AI%20%28TinyML%20/%20model%20custom%29." target="_blank" rel="noopener">Tanya via WhatsApp →</a>
+      </div>
+      <div class="svc">
+        <div class="svc-icon"><svg viewBox="0 0 24 24"><path d="M12 2 3 7v10l9 5 9-5V7l-9-5Z"/><path d="m3 7 9 5 9-5M12 12v10"/></svg></div>
+        <h3>Fixino 3D</h3><div class="for">Desain CAD &amp; 3D print</div>
+        <p>Casing yang pas dengan board-mu, part pengganti, bracket, sampai maket dan prototipe.</p>
+        <ul><li>Desain casing elektronik</li><li>Print PLA, PETG, TPU</li><li>Maket untuk alat IoT</li><li>File STL diserahkan</li></ul>
+        <div class="price"><small>Print mulai dari</small><b>Rp 1.200/gram</b></div><a class="svc-link" href="https://wa.me/6285975235207?text=Halo%20Fixino%2C%20saya%20ingin%20bertanya%20tentang%20jasa%20desain%20dan%20print%203D." target="_blank" rel="noopener">Tanya via WhatsApp →</a>
+      </div>
+      <div class="svc">
+        <div class="svc-icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 7h4v4M11 11l6 6M7 17h2M17 7v2"/><circle cx="17" cy="17" r="1"/><circle cx="7" cy="7" r="1"/></svg></div>
+        <h3>Skematik &amp; PCB</h3><div class="for">Maker, bengkel &amp; produk</div>
+        <p>Ganti papan lubang dengan PCB yang rapi. File siap cetak, tinggal dipesan ke pabrik.</p>
+        <ul><li>Skematik rapi (PDF + sumber)</li><li>Layout PCB 2 layer</li><li>Gerber, drill &amp; BOM</li><li>Panduan pemesanan cetak</li></ul>
+        <div class="price"><small>Mulai dari</small><b>Rp 100 rb</b></div><a class="svc-link" href="https://wa.me/6285975235207?text=Halo%20Fixino%2C%20saya%20ingin%20tanya%20estimasi%20harga%20untuk%20layanan%20Skematik%20%26%20PCB." target="_blank" rel="noopener">Tanya via WhatsApp →</a>
+      </div>
+      <div class="svc">
+        <div class="svc-icon"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="14" height="11" rx="2"/><rect x="15" y="8" width="7" height="13" rx="1.5"/><path d="M6 19h6"/></svg></div>
+        <h3>Web &amp; App IoT</h3><div class="for">Terhubung ke perangkat</div>
+        <p>Dashboard web dan aplikasi Android untuk memantau dan mengontrol alatmu dari mana saja.</p>
+        <ul><li>Data sensor realtime &amp; grafik</li><li>Kontrol relay / aktuator</li><li>Aplikasi Android (WiFi / BLE)</li><li>Integrasi ke alat yang sudah ada</li></ul>
+        <div class="price"><small>Mulai dari</small><b>Rp 2 jt</b></div><a class="svc-link" href="https://wa.me/6285975235207?text=Halo%20Fixino%2C%20saya%20ingin%20tanya%20estimasi%20harga%20untuk%20layanan%20Web%20%26%20App%20IoT." target="_blank" rel="noopener">Tanya via WhatsApp →</a>
+      </div>
+    </div>
+    <p class="price-note">Harga jasa, belum termasuk komponen. Rincian harga diberikan setelah konsultasi gratis.</p>
+  </div>
+</section>
+
+<section id="portofolio" class="bg-paper">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Portofolio</div>
+      <h2 class="display">Proyek Kami</h2>
+      <p>Alat yang sudah kami rakit, dari maket sampai yang terpasang di lokasi. Proyek klien ditampilkan dengan izin, tanpa nama.</p>
+    </div>
+    <div class="pf-grid">
+      <article class="pf" id="proyek-smart-home">
+        <div class="pf-img"><img src="img/smart-home.jpg" alt="Smart Home – proyek Fixino" loading="lazy" width="1080" height="1350"></div>
+        <div class="pf-body"><span class="pf-label">Proyek Klien</span><h3>Smart Home</h3><p class="hook">Mau hujan? Atap menutup sendiri.</p>
+          <ul class="work"><li>Sensor cuaca + model ANN prediksi hujan</li><li>Mekanik atap dan motor penggerak</li><li>Sistem akses pintu RFID</li></ul>
+          <div class="stack"><span>ESP32</span><span>ANN</span><span>RFID</span></div>
+          <a class="pf-cta" href="https://wa.me/6285975235207?text=Halo%20Fixino%2C%20saya%20tertarik%20dengan%20alat%20seperti%20Smart%20Home.%20Boleh%20konsultasi%3F" target="_blank" rel="noopener">Mau alat seperti ini →</a></div>
+      </article>
+      <article class="pf" id="proyek-plts">
+        <div class="pf-img"><img src="img/plts.jpg" alt="Monitoring PLTS – proyek Fixino" loading="lazy" width="1080" height="1350"></div>
+        <div class="pf-body"><span class="pf-label">Founder Project</span><h3>Monitoring PLTS</h3><p class="hook">Berapa listrik yang benar-benar dihasilkan panel surya?</p>
+          <ul class="work"><li>PLC Haiwell + sensor PZEM-017</li><li>Komunikasi Modbus RS485</li><li>Dashboard IoT, terpasang di lokasi nyata</li></ul>
+          <div class="stack"><span>PLC</span><span>Modbus RS485</span><span>IoT</span></div>
+          <a class="pf-cta" href="https://wa.me/6285975235207?text=Halo%20Fixino%2C%20saya%20tertarik%20dengan%20alat%20seperti%20Monitoring%20PLTS.%20Boleh%20konsultasi%3F" target="_blank" rel="noopener">Mau alat seperti ini →</a></div>
+      </article>
+      <article class="pf" id="proyek-smart-farming">
+        <div class="pf-img"><img src="img/smart-farming.jpg" alt="Smart Farming – proyek Fixino" loading="lazy" width="1080" height="1350"></div>
+        <div class="pf-body"><span class="pf-label">Proyek Klien</span><h3>Smart Farming</h3><p class="hook">Siram tanaman pakai prediksi, bukan jadwal.</p>
+          <ul class="work"><li>Training model ANN dari data sensor</li><li>Deploy model ke ESP32 (TinyML)</li><li>Akurasi keputusan 95,8%</li></ul>
+          <div class="stack"><span>ESP32</span><span>TinyML</span><span>ANN</span></div>
+          <a class="pf-cta" href="https://wa.me/6285975235207?text=Halo%20Fixino%2C%20saya%20tertarik%20dengan%20alat%20seperti%20Smart%20Farming.%20Boleh%20konsultasi%3F" target="_blank" rel="noopener">Mau alat seperti ini →</a></div>
+      </article>
+      <article class="pf" id="proyek-monitor-kolam">
+        <div class="pf-img"><img src="img/monitor-kolam.jpg" alt="Monitor Kolam – proyek Fixino" loading="lazy" width="1080" height="1350"></div>
+        <div class="pf-body"><span class="pf-label">Proyek Klien</span><h3>Monitor Kolam</h3><p class="hook">Ikan stres sebelum kondisi air ketahuan.</p>
+          <ul class="work"><li>Kalibrasi sensor suhu + pH</li><li>Firmware ESP8266 + tampilan LCD</li><li>Uji di air kolam sungguhan</li></ul>
+          <div class="stack"><span>ESP8266</span><span>pH</span><span>LCD</span></div>
+          <a class="pf-cta" href="https://wa.me/6285975235207?text=Halo%20Fixino%2C%20saya%20tertarik%20dengan%20alat%20seperti%20Monitor%20Kolam.%20Boleh%20konsultasi%3F" target="_blank" rel="noopener">Mau alat seperti ini →</a></div>
+      </article>
+      <article class="pf" id="proyek-sortir-otomatis">
+        <div class="pf-img"><img src="img/sortir-otomatis.jpg" alt="Sortir Otomatis – proyek Fixino" loading="lazy" width="1080" height="1350"></div>
+        <div class="pf-body"><span class="pf-label">Proyek Klien</span><h3>Sortir Otomatis</h3><p class="hook">Sortir paket manual makan waktu.</p>
+          <ul class="work"><li>Mekanik conveyor + 3 servo pengarah</li><li>Integrasi QR scanner GM66</li><li>20 paket tersortir tanpa kesalahan</li></ul>
+          <div class="stack"><span>Arduino</span><span>Conveyor</span><span>Servo</span></div>
+          <a class="pf-cta" href="https://wa.me/6285975235207?text=Halo%20Fixino%2C%20saya%20tertarik%20dengan%20alat%20seperti%20Sortir%20Otomatis.%20Boleh%20konsultasi%3F" target="_blank" rel="noopener">Mau alat seperti ini →</a></div>
+      </article>
+      <article class="pf" id="proyek-smart-poultry">
+        <div class="pf-img"><img src="img/smart-poultry.jpg" alt="Smart Poultry – proyek Fixino" loading="lazy" width="1080" height="1350"></div>
+        <div class="pf-body"><span class="pf-label">Founder Project</span><h3>Smart Poultry</h3><p class="hook">Kandang dipantau dari HP, bukan dicek tiap jam.</p>
+          <ul class="work"><li>Sensor suhu, kelembapan, cahaya</li><li>Kipas, lampu, pompa, servo pakan</li><li>Kontrol dan pantau lewat Blynk</li></ul>
+          <div class="stack"><span>ESP32</span><span>DHT22</span><span>Blynk</span></div>
+          <a class="pf-cta" href="https://wa.me/6285975235207?text=Halo%20Fixino%2C%20saya%20tertarik%20dengan%20alat%20seperti%20Smart%20Poultry.%20Boleh%20konsultasi%3F" target="_blank" rel="noopener">Mau alat seperti ini →</a></div>
+      </article>
+      <article class="pf" id="proyek-kolam-koi">
+        <div class="pf-img"><img src="img/kolam-koi.jpg" alt="Kolam Koi Pintar – proyek Fixino" loading="lazy" width="1080" height="1350"></div>
+        <div class="pf-body"><span class="pf-label">Founder Project</span><h3>Kolam Koi Pintar</h3><p class="hook">pH dan pakan koi terjaga otomatis.</p>
+          <ul class="work"><li>Sensor pH + suhu DS18B20</li><li>Pakan otomatis 4 kali sehari (RTC)</li><li>pH terjaga di 6,0–8,0</li></ul>
+          <div class="stack"><span>Arduino Nano</span><span>pH</span><span>RTC</span></div>
+          <a class="pf-cta" href="https://wa.me/6285975235207?text=Halo%20Fixino%2C%20saya%20tertarik%20dengan%20alat%20seperti%20Kolam%20Koi%20Pintar.%20Boleh%20konsultasi%3F" target="_blank" rel="noopener">Mau alat seperti ini →</a></div>
+      </article>
+      <article class="pf" id="proyek-palang-otomatis">
+        <div class="pf-img"><img src="img/palang-otomatis.jpg" alt="Palang Otomatis – proyek Fixino" loading="lazy" width="1080" height="1350"></div>
+        <div class="pf-body"><span class="pf-label">Founder Project</span><h3>Palang Otomatis</h3><p class="hook">Jalur khusus hanya untuk kendaraan terdaftar.</p>
+          <ul class="work"><li>Deteksi keytag Bluetooth</li><li>Servo penggerak palang</li><li>Uji coba berhasil 80%</li></ul>
+          <div class="stack"><span>ESP32</span><span>Bluetooth</span><span>Servo</span></div>
+          <a class="pf-cta" href="https://wa.me/6285975235207?text=Halo%20Fixino%2C%20saya%20tertarik%20dengan%20alat%20seperti%20Palang%20Otomatis.%20Boleh%20konsultasi%3F" target="_blank" rel="noopener">Mau alat seperti ini →</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="cara-order">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Cara Order</div>
+      <h2 class="display">Mau Bikin Alat?</h2>
+      <p>Empat langkah, dan kamu selalu tahu sampai mana alatmu dikerjakan.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="num">01</div><h3>Konsultasi Gratis</h3><p>Ceritakan idenya, kami bantu cek kebutuhan dan kelayakannya.</p></div>
+      <div class="step"><div class="num">02</div><h3>Desain &amp; Penawaran</h3><p>Kami susun rancangan alat, daftar komponen, estimasi waktu, dan harga.</p></div>
+      <div class="step"><div class="num">03</div><h3>DP 50% &amp; Pengerjaan</h3><p>Alat mulai dirakit dan diprogram, dan kamu mendapat update progres.</p></div>
+      <div class="step"><div class="num">04</div><h3>Uji &amp; Serah Terima</h3><p>Alat diuji bersama, dijelaskan cara pakainya, lalu pelunasan.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="bg-paper">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">FAQ</div>
+      <h2 class="display">Pertanyaan Umum</h2>
+    </div>
+    <div class="faq">
+      <details open><summary>Berapa lama waktu pengerjaannya?</summary><p>Tergantung kompleksitas alat. Perkiraan jadwal yang realistis selalu kami tuliskan di penawaran sebelum pengerjaan dimulai.</p></details>
+      <details><summary>Apakah ada garansi?</summary><p>Ya. Setiap proyek mendapat garansi 14 hari setelah serah terima dan revisi maksimal 2 kali.</p></details>
+      <details><summary>Siapa yang membeli komponennya?</summary><p>Komponen kami belikan agar kualitasnya terjamin, dan dicantumkan terpisah di penawaran. DP 50% digunakan untuk pembelian komponen.</p></details>
+      <details><summary>Wilayah mana saja yang dilayani?</summary><p>Instalasi di lokasi melayani Depok dan sekitarnya. Desain 3D, PCB, model AI, dan web/app dapat dikerjakan jarak jauh.</p></details>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="cta">
+      <div>
+        <h2 class="display">Punya Ide Alat?<br><span>Ceritakan ke Kami.</span></h2>
+        <p>Konsultasi gratis, tanpa komitmen. From Code to Circuit, We Build It.</p>
+      </div>
+      <a class="btn btn-grad" href="https://wa.me/6285975235207?text=Halo%20Fixino%2C%20saya%20ingin%20konsultasi%20tentang%20pembuatan%20alat." target="_blank" rel="noopener">Chat WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a href="#" class="logo"><img class="logo-mark" src="data:image/png;base64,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" alt="Logo Fixino">Fixino</a>
+    <span>From Code to Circuit, We Build It. · Depok &amp; sekitarnya · +62 859-7523-5207</span>
+    <div class="socials">
+      <a href="https://www.instagram.com/fixino.id/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8"/></svg></a>
+      <a href="https://www.tiktok.com/@fixino.id" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M14 3v11a4 4 0 1 1-4-4"/><path d="M14 3c0 3 2 5 5 5"/></svg></a>
+      <a href="https://wa.me/6285975235207?text=Halo%20Fixino%2C%20saya%20ingin%20konsultasi%20tentang%20pembuatan%20alat." target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M3 21l1.5-4.5A9 9 0 1 1 8 20Z"/></svg></a>
+    </div>
+  </div>
+</footer>
+
+
+<button class="chat-launch" id="chatLaunch" type="button" aria-label="Buka Asisten Fixino"><span class="av"><img src="data:image/png;base64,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" alt=""></span><span class="t">Tanya Fixino</span><span class="ping"></span></button>
+<div class="chat" id="chat" role="dialog" aria-label="Asisten Fixino">
+  <div class="chat-head"><span class="av"><img src="data:image/png;base64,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" alt=""></span><div><b>Asisten Fixino</b><small>Online · balasan otomatis</small></div><button class="chat-close" id="chatClose" type="button" aria-label="Tutup">×</button></div>
+  <div class="chat-body" id="chatBody"></div>
+  <form class="chat-input" id="chatForm"><input id="chatText" type="text" placeholder="Tulis pertanyaanmu…" autocomplete="off" aria-label="Pertanyaan"><button type="submit" aria-label="Kirim"><svg viewBox="0 0 24 24"><path d="M22 2 11 13"/><path d="m22 2-7 20-4-9-9-4 20-7Z"/></svg></button></form>
+  <div class="chat-note">Asisten otomatis, jawaban bisa keliru. Jangan kirim data pribadi di sini. Untuk order, lanjutkan ke admin via WhatsApp.</div>
+</div>
+
+<script>
+(function(){
+  /* ---------- SLIDER ---------- */
+  const track=document.getElementById('track'), dotsEl=document.getElementById('dots');
+  const slides=[...track.children];
+  slides.forEach((_,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Slide '+(i+1));b.onclick=()=>go(i);dotsEl.appendChild(b);});
+  const dots=[...dotsEl.children];
+  let cur=0, timer=null;
+  function go(i){cur=(i+slides.length)%slides.length;track.scrollTo({left:cur*track.clientWidth,behavior:'smooth'});mark();}
+  function mark(){dots.forEach((d,k)=>d.classList.toggle('on',k===cur));}
+  track.addEventListener('scroll',()=>{const i=Math.round(track.scrollLeft/track.clientWidth);if(i!==cur){cur=i;mark();}},{passive:true});
+  document.querySelectorAll('.nav-arrow').forEach(b=>b.onclick=()=>{go(cur+ +b.dataset.dir);restart();});
+  function start(){stop();timer=setInterval(()=>go(cur+1),4500);}
+  function stop(){if(timer)clearInterval(timer);timer=null;}
+  function restart(){start();}
+  const sc=document.querySelector('.showcase');
+  sc.addEventListener('mouseenter',stop);sc.addEventListener('mouseleave',start);
+  track.addEventListener('touchstart',stop,{passive:true});track.addEventListener('touchend',()=>setTimeout(start,4000),{passive:true});
+  if(!matchMedia('(prefers-reduced-motion: reduce)').matches)start();
+  mark();
+
+  /* ---------- CHATBOT ---------- */
+  // Isi dengan alamat Cloudflare Worker setelah dipasang, contoh:
+  // const CHAT_ENDPOINT='https://fixino-chat.namakamu.workers.dev';
+  // Jika dikosongkan, chatbot memakai jawaban otomatis bawaan saja.
+  const CHAT_ENDPOINT='';
+  const history=[];
+  const WA='https://wa.me/6285975235207?text=';
+  const wa=(t,label='Chat admin di WhatsApp')=>`<a class="wa" href="${WA+encodeURIComponent(t)}" target="_blank" rel="noopener">${label}</a>`;
+  const MAIN=['Layanan apa saja?','Berapa harganya?','Cara order','Lihat portofolio','Bisa untuk alat TA?','Chat admin'];
+  const PRICES={
+    'Alat TA (Campus)':'Mulai Rp 500 rb untuk perakitan alat TA sesuai rancanganmu. Paket dengan dashboard IoT mulai Rp 1,25 jt, dan alat TA dengan AI (TinyML) mulai Rp 1,75 jt.',
+    'Monitoring usaha':'Monitor Basic mulai Rp 1,5 jt: 1 alat ESP32 dengan 1–3 sensor, dipasang di lokasi, lengkap dengan dashboard dan notifikasi WhatsApp/Telegram. Ada biaya perawatan bulanan Rp 100–250 rb.',
+    'AI / TinyML':'TinyML di dalam alat mulai Rp 1,75 jt. Model ML custom dari data klien mulai Rp 2 jt.',
+    '3D print':'Print PLA Rp 1.200/gram, PETG Rp 1.500/gram, TPU Rp 2.000/gram (minimal order Rp 35 rb). Desain casing mulai Rp 150 rb, desain sederhana mulai Rp 75 rb.',
+    'PCB':'Skematik saja mulai Rp 100 rb. PCB 2 layer lengkap dengan Gerber dan BOM mulai Rp 250 rb.',
+    'Web & App':'Desain UI Rp 100 rb/layar. Web dashboard IoT mulai Rp 2 jt, aplikasi Android untuk kontrol alat mulai Rp 3 jt.'
+  };
+  const R=[
+    {k:['halo','hai','hi','assalam','pagi','siang','sore','malam','permisi'],a:()=>({t:'Halo! 👋 Ada yang bisa dibantu? Pilih topik di bawah atau tulis pertanyaanmu.',q:MAIN})},
+    {k:['layanan','jasa','bisa apa','bikin apa','buat apa','servis','service'],a:()=>({t:'Fixino mengerjakan:\n• Alat tugas akhir & riset (Arduino/ESP32)\n• Monitoring IoT untuk usaha, kandang, kolam\n• AI/TinyML yang berjalan di dalam alat\n• Desain & print 3D (casing, part, maket)\n• Desain skematik & PCB\n• Web dashboard & aplikasi Android yang terhubung ke alat',q:['Berapa harganya?','Cara order','Lihat portofolio']})},
+    {k:['harga','biaya','berapa','tarif','price','murah','mahal','budget','bujet','estimasi'],a:()=>({t:'Harga tergantung layanannya. Mau lihat yang mana?',q:Object.keys(PRICES)})},
+    {k:['order','pesan','cara','alur','proses','mulai','pemesanan'],a:()=>({t:'Alurnya 4 langkah:\n1. Konsultasi gratis via WhatsApp/DM\n2. Kami kirim rancangan, daftar komponen, estimasi waktu & harga\n3. DP 50%, lalu alat dirakit dan kamu dapat update progres\n4. Alat diuji bersama, dijelaskan cara pakainya, lalu pelunasan',q:['Chat admin','Berapa harganya?']})},
+    {k:['laporan','joki','jurnal','penulisan','nulis','bab ','presentasi','ppt','makalah'],a:()=>({t:'Untuk penulisan seperti laporan, bab skripsi, jurnal, atau presentasi, kami tidak mengerjakannya. Fixino fokus di alatnya: rangkaian, firmware, dashboard, sampai model AI. Setelah jadi, cara kerja alatnya kami jelaskan sampai kamu paham, supaya kamu bisa mempertanggungjawabkannya sendiri.',q:['Bisa untuk alat TA?','Berapa harganya?']})},
+    {k:['tugas akhir','skripsi','ta ','alat ta','mahasiswa','kampus','tugas','sidang'],a:()=>({t:'Bisa! Untuk tugas akhir, kami mengerjakan alatnya: rangkaian, firmware, dashboard, sampai model AI kalau dibutuhkan. Riset, analisis, dan penulisan tetap dikerjakan mahasiswa, dan cara kerja alatnya kami jelaskan sampai kamu paham.',q:['Berapa harganya?','Cara order','Chat admin']})},
+    {k:['lama','berapa hari','waktu','durasi','deadline','kapan selesai','cepat'],a:()=>({t:'Lama pengerjaan tergantung kompleksitas alat. Perkiraan jadwal yang realistis kami tuliskan di penawaran sebelum mulai. Kalau ada deadline, sampaikan saat konsultasi ya.',q:['Chat admin','Cara order']})},
+    {k:['garansi','rusak','error','revisi','jaminan'],a:()=>({t:'Setiap proyek mendapat garansi 14 hari setelah serah terima, dengan revisi maksimal 2 kali.',q:['Cara order','Chat admin']})},
+    {k:['lokasi','alamat','dimana','di mana','area','wilayah','depok','jakarta','bogor','luar kota','kirim','ongkir','cod'],a:()=>({t:'Kami berbasis di Depok. Instalasi di lokasi melayani Depok dan sekitarnya. Desain 3D, PCB, model AI, dan web/app bisa dikerjakan jarak jauh.',q:['Chat admin','Layanan apa saja?']})},
+    {k:['komponen','sensor','beli sendiri','part'],a:()=>({t:'Secara default komponen kami yang belikan supaya kualitasnya terjamin, dan biayanya dicantumkan terpisah di penawaran. DP 50% dipakai untuk membeli komponen.',q:['Berapa harganya?','Chat admin']})},
+    {k:['dp','bayar','pembayaran','transfer','lunas','cicil'],a:()=>({t:'Pembayaran: DP 50% sebelum pengerjaan dimulai, sisanya saat serah terima setelah alat diuji bersama.',q:['Cara order','Chat admin']})},
+    {k:['portofolio','portfolio','contoh','proyek','hasil','karya'],a:()=>{document.getElementById('portofolio').scrollIntoView({behavior:'smooth'});return {t:'Sudah saya arahkan ke bagian Portofolio 👇 Ada Smart Home, Monitoring PLTS, Smart Farming, Monitor Kolam, Sortir Otomatis, Smart Poultry, Kolam Koi, dan Palang Otomatis.',q:['Mau alat seperti itu','Berapa harganya?']}}},
+    {k:['ai','tinyml','machine learning','model','prediksi','deteksi','kamera'],a:()=>({t:'Kami bisa membuat model machine learning dari datamu dan menjalankannya langsung di ESP32 (TinyML). Hasilnya alat yang bisa klasifikasi, prediksi, atau deteksi, tetap jalan tanpa internet.',q:['AI / TinyML','Chat admin']})},
+    {k:['3d','print','casing','cetak','filament','maket'],a:()=>({t:PRICES['3D print'],q:['Chat admin','Layanan apa saja?']})},
+    {k:['pcb','skematik','gerber'],a:()=>({t:PRICES['PCB'],q:['Chat admin']})},
+    {k:['web','app','aplikasi','android','dashboard'],a:()=>({t:PRICES['Web & App'],q:['Chat admin']})},
+    {k:['monitoring','kandang','kolam','freezer','kulkas','umkm','usaha','toko','kos','peternak','tambak'],a:()=>({t:PRICES['Monitoring usaha'],q:['Chat admin','Cara order']})},
+    {k:['scam','penipu','tipu','aman','percaya','terpercaya','legit','asli'],a:()=>({t:'Wajar untuk berhati-hati 🙂 Kamu bisa lihat hasil kerja kami di bagian Portofolio dan Instagram @fixino.id. Konsultasi gratis tanpa komitmen, penawaran tertulis sebelum DP, dan alat diuji bersama sebelum pelunasan.',q:['Lihat portofolio','Chat admin']})},
+    {k:['terima kasih','makasih','thanks','thx','oke','ok','sip','mantap'],a:()=>({t:'Sama-sama! Kalau sudah siap, langsung chat admin ya.',q:['Chat admin']})},
+  ];
+  const body=document.getElementById('chatBody'), chat=document.getElementById('chat');
+  function bubble(html,who,plain){if(plain!==undefined)history.push({role:who,text:plain});const d=document.createElement('div');d.className='msg '+who;d.innerHTML=html;body.appendChild(d);body.scrollTop=body.scrollHeight;return d;}
+  function quick(list){if(!list||!list.length)return;const w=document.createElement('div');w.className='quick';list.forEach(t=>{const b=document.createElement('button');b.type='button';b.textContent=t;b.onclick=()=>{w.remove();ask(t,true);};w.appendChild(b);});body.appendChild(w);body.scrollTop=body.scrollHeight;}
+  function reply(r){const ty=document.createElement('div');ty.className='msg bot typing';ty.innerHTML='<i></i><i></i><i></i>';body.appendChild(ty);body.scrollTop=body.scrollHeight;
+    setTimeout(()=>{ty.remove();bubble(r.t,'bot',r.t.replace(/<[^>]+>/g,''));quick(r.q);},550+Math.min(r.t.length*6,900));}
+  function esc(t){return t.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+  function ask(text,fromButton){
+    bubble(esc(text),'user',text);
+    const t=' '+text.toLowerCase()+' ';
+    if(PRICES[text]) return reply({t:PRICES[text]+'\n\nHarga jasa, belum termasuk komponen. Rincian final diberikan setelah konsultasi.\n'+wa('Halo Fixino, saya ingin tanya estimasi harga untuk '+text+'.','Minta estimasi via WhatsApp'),q:['Harga layanan lain','Cara order']});
+    if(text==='Harga layanan lain') return reply({t:'Pilih layanannya:',q:Object.keys(PRICES)});
+    if(text==='Chat admin'||/admin|whatsapp|\bwa\b|kontak|hubungi|nomor|cs\b|orang/.test(t)) return reply({t:'Siap, langsung lanjut ke admin Fixino di WhatsApp ya. Biasanya dibalas di jam istirahat dan malam hari.\n'+wa('Halo Fixino, saya ingin konsultasi tentang pembuatan alat.'),q:[]});
+    if(text==='Mau alat seperti itu') return reply({t:'Mantap! Ceritakan alat yang kamu mau ke admin, nanti dibantu cek kebutuhannya.\n'+wa('Halo Fixino, saya tertarik dengan salah satu proyek di portofolio. Boleh konsultasi?'),q:[]});
+    if(CHAT_ENDPOINT && !fromButton) return askAI(text);
+    local(text);
+  }
+  function local(text){
+    const t=' '+text.toLowerCase()+' ';
+    let best=null,score=0;
+    for(const r of R){let s=0;for(const k of r.k){if(t.includes(k))s+=k.length;}if(s>score){score=s;best=r;}}
+    if(best) return reply(best.a());
+    reply({t:'Pertanyaan ini lebih baik dijawab langsung oleh tim kami. Mau saya teruskan ke WhatsApp?\n'+wa('Halo Fixino, saya mau tanya: '+text,'Tanyakan ke admin'),q:MAIN});
+  }
+  async function askAI(text){
+    const ty=document.createElement('div');ty.className='msg bot typing';ty.innerHTML='<i></i><i></i><i></i>';body.appendChild(ty);body.scrollTop=body.scrollHeight;
+    try{
+      const ctrl=new AbortController();const to=setTimeout(()=>ctrl.abort(),15000);
+      const res=await fetch(CHAT_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({messages:history.slice(-8)}),signal:ctrl.signal});
+      clearTimeout(to);
+      const data=await res.json();
+      if(!res.ok||!data.reply)throw new Error(data.error||'gagal');
+      ty.remove();
+      bubble(esc(data.reply),'bot',data.reply);
+      quick(['Chat admin','Berapa harganya?','Lihat portofolio']);
+    }catch(e){ty.remove();local(text);}
+  }
+  let started=false;
+  function open(){chat.classList.add('open');document.querySelector('.chat-launch .ping')?.remove();
+    if(!started){started=true;reply({t:'Halo! 👋 Saya Asisten Fixino.\nSaya bisa bantu jawab soal layanan, harga, dan cara order. Mau tanya apa?',q:MAIN});}
+    setTimeout(()=>document.getElementById('chatText').focus({preventScroll:true}),250);}
+  function close(){chat.classList.remove('open');}
+  document.getElementById('chatLaunch').onclick=()=>chat.classList.contains('open')?close():open();
+  document.getElementById('chatClose').onclick=close;
+  document.querySelectorAll('[data-open-chat]').forEach(b=>b.addEventListener('click',open));
+  document.getElementById('chatForm').onsubmit=e=>{e.preventDefault();const i=document.getElementById('chatText');const v=i.value.trim();if(!v)return;i.value='';body.querySelectorAll('.quick').forEach(q=>q.remove());ask(v);};
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')close();});
+})();
+</script>
+
+</body>
+</html>
